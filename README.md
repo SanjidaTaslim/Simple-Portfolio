@@ -1,2 +1,2 @@
 # Simple-Portfolio
-This is a simple portfolio project.
+Made a simple and a sample portfolio by using HTML, CSS and JavaScript
